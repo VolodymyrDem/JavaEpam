@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Social Network Registration Form - Join our community today">
+    <title>Social Network - Sign Up</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="main-container">
+        <section class="registration-section">
+            <header class="form-header">
+                <h1 class="form-title">Join Our Community</h1>
+                <p class="form-subtitle">Create your account and connect with friends</p>
+            </header>
+
+            <form id="registrationForm" class="registration-form" novalidate>
+                <!-- Username Field -->
+                <div class="form-group">
+                    <label for="username" class="form-label">Username</label>
+                    <input 
+                        type="text" 
+                        id="username" 
+                        name="username" 
+                        class="form-input" 
+                        placeholder="Choose a unique username"
+                        required
+                        minlength="3"
+                        maxlength="20"
+                        aria-describedby="username-error"
+                    >
+                    <span class="error-message" id="username-error" role="alert"></span>
+                </div>
+
+                <!-- Email Field -->
+                <div class="form-group">
+                    <label for="email" class="form-label">Email Address</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        class="form-input" 
+                        placeholder="your.email@example.com"
+                        required
+                        aria-describedby="email-error"
+                    >
+                    <span class="error-message" id="email-error" role="alert"></span>
+                </div>
+
+                <!-- Password Field -->
+                <div class="form-group">
+                    <label for="password" class="form-label">Password</label>
+                    <div class="password-wrapper">
+                        <input 
+                            type="password" 
+                            id="password" 
+                            name="password" 
+                            class="form-input" 
+                            placeholder="Create a strong password"
+                            required
+                            minlength="8"
+                            aria-describedby="password-error password-strength"
+                        >
+                        <button type="button" class="toggle-password" aria-label="Toggle password visibility">
+                            <span class="eye-icon">👁️</span>
+                        </button>
+                    </div>
+                    <div class="password-strength" id="password-strength">
+                        <div class="strength-bar">
+                            <div class="strength-bar-fill"></div>
+                        </div>
+                        <span class="strength-text">Password strength: <span class="strength-level">-</span></span>
+                    </div>
+                    <span class="error-message" id="password-error" role="alert"></span>
+                </div>
+
+                <!-- Confirm Password Field -->
+                <div class="form-group">
+                    <label for="confirmPassword" class="form-label">Confirm Password</label>
+                    <div class="password-wrapper">
+                        <input 
+                            type="password" 
+                            id="confirmPassword" 
+                            name="confirmPassword" 
+                            class="form-input" 
+                            placeholder="Re-enter your password"
+                            required
+                            aria-describedby="confirmPassword-error"
+                        >
+                        <button type="button" class="toggle-password" aria-label="Toggle password visibility">
+                            <span class="eye-icon">👁️</span>
+                        </button>
+                    </div>
+                    <span class="error-message" id="confirmPassword-error" role="alert"></span>
+                </div>
+
+                <!-- Date of Birth Field -->
+                <div class="form-group">
+                    <label for="dateOfBirth" class="form-label">Date of Birth</label>
+                    <input 
+                        type="date" 
+                        id="dateOfBirth" 
+                        name="dateOfBirth" 
+                        class="form-input" 
+                        required
+                        aria-describedby="dateOfBirth-error"
+                    >
+                    <span class="error-message" id="dateOfBirth-error" role="alert"></span>
+                </div>
+
+                <!-- Gender Field -->
+                <div class="form-group">
+                    <label class="form-label">Gender</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="male" class="radio-input" required>
+                            <span class="radio-text">Male</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="female" class="radio-input" required>
+                            <span class="radio-text">Female</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="other" class="radio-input" required>
+                            <span class="radio-text">Other</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="prefer-not-to-say" class="radio-input" required>
+                            <span class="radio-text">Prefer not to say</span>
+                        </label>
+                    </div>
+                    <span class="error-message" id="gender-error" role="alert"></span>
+                </div>
+
+                <!-- Terms and Conditions -->
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input 
+                            type="checkbox" 
+                            id="terms" 
+                            name="terms" 
+                            class="checkbox-input" 
+                            required
+                            aria-describedby="terms-error"
+                        >
+                        <span class="checkbox-text">
+                            I agree to the <a href="#" class="terms-link">Terms and Conditions</a> 
+                            and <a href="#" class="terms-link">Privacy Policy</a>
+                        </span>
+                    </label>
+                    <span class="error-message" id="terms-error" role="alert"></span>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="form-actions">
+                    <button type="submit" class="submit-button">
+                        Create Account
+                    </button>
+                </div>
+
+                <!-- Success/Error Messages -->
+                <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+            </form>
+
+            <footer class="form-footer">
+                <p class="footer-text">Already have an account? <a href="#" class="footer-link">Sign in</a></p>
+            </footer>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
